@@ -151,7 +151,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <rect x="16" y="36" width="5" height="9" rx="2.5" stroke="none"/><rect x="27" y="36" width="5" height="9" rx="2.5" stroke="none"/>
         </svg>
         <span class="dv"></span>
-        <span class="dt"><strong>Download for Android</strong><span>Version 1.0.0, 59.5 MB</span></span>
+        <span class="dt"><strong>Download for Android</strong><span>Version <span class="app-ver">1.0.1</span>, <span class="app-size">59.7 MB</span></span></span>
         <span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg></span>
       </a>
       <div class="stats" aria-live="polite">
@@ -223,7 +223,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <footer>
   <div class="wrap">
-    <div>AKC Shopping 1.0.0, made in Malawi 🇲🇼</div>
+    <div>AKC Shopping <span class="app-ver">1.0.1</span>, made in Malawi 🇲🇼</div>
     <div><a href="https://akc-shopping.github.io/legal/">Terms and policies</a></div>
     <div>A product of All Kind Choice (AKC) Tech Ltd</div>
   </div>
@@ -284,6 +284,20 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     if(e.key==='ArrowLeft'){e.preventDefault();go(Math.max(0,cur()-1))}
   });
   mark();
+})();
+</script>
+<script>
+// Fills in the version and APK size from the latest GitHub release.
+// If GitHub can't be reached, the text already on the page stays.
+(function(){
+  fetch('https://api.github.com/repos/AKC-SHOPPING/akc-shopping-app/releases/latest')
+    .then(function(r){if(!r.ok)throw 0;return r.json()})
+    .then(function(rel){
+      function fill(cls,text){var els=document.querySelectorAll(cls);for(var i=0;i<els.length;i++)els[i].textContent=text}
+      if(rel.tag_name)fill('.app-ver',rel.tag_name.replace(/^v/i,''));
+      var apk=(rel.assets||[]).filter(function(a){return a.name==='AKC-Shopping.apk'})[0];
+      if(apk&&apk.size)fill('.app-size',(apk.size/1048576).toFixed(1)+' MB');
+    }).catch(function(){});
 })();
 </script>
 </body>
