@@ -1,311 +1,150 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AKC Shopping: All You Need, All in One Place</title>
+<title>AKC Shopping: All You Need, All in One Place | All Kind Choice Tech Ltd</title>
 <meta name="description" content="Download AKC Shopping for Android. Browse many vendors, pay with Airtel Money, TNM Mpamba or bank transfer, and track your delivery.">
-<meta property="og:title" content="AKC Shopping">
-<meta property="og:description" content="All You Need, All in One Place. Download the Android app.">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml"></svg>">
+<meta name="theme-color" content="#060b1f">
+<link rel="canonical" href="https://akc-shopping.github.io/akc-shopping-app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="All Kind Choice Tech Ltd">
+<meta property="og:title" content="AKC Shopping: All You Need, All in One Place | All Kind Choice Tech Ltd">
+<meta property="og:description" content="Download AKC Shopping for Android. Browse many vendors, pay with Airtel Money, TNM Mpamba or bank transfer, and track your delivery.">
+<meta property="og:url" content="https://akc-shopping.github.io/akc-shopping-app/">
+<meta property="og:image" content="https://akc-shopping.github.io/images/akc-tech.jpg">
+<meta property="og:image:alt" content="All Kind Choice Tech Ltd logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AKC Shopping: All You Need, All in One Place | All Kind Choice Tech Ltd">
+<meta name="twitter:description" content="Download AKC Shopping for Android. Browse many vendors, pay with Airtel Money, TNM Mpamba or bank transfer, and track your delivery.">
+<meta name="twitter:image" content="https://akc-shopping.github.io/images/akc-tech.jpg">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700&family=Montserrat:ital,wght@1,800;1,900&display=swap" rel="stylesheet">
-<style>
-:root{
-  --red:#CC0000; --red-deep:#9a0000; --ink:#211c1b; --paper:#fbf7f4;
-  --blue:#1B4F8A; --line:#e6dcd5; --muted:#665d59;
-  --head:"Unbounded","Segoe UI",Roboto,Arial,sans-serif;
-  --body:"Manrope","Segoe UI",Roboto,Arial,sans-serif;
-}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.6;font-size:16px}
-@media (min-width:821px){body{font-size:17px}}
-a{color:inherit}
-:focus-visible{outline:3px solid #ffd54a;outline-offset:3px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-
-nav{background:#fff}
-nav .wrap{display:flex;align-items:center;min-height:84px;padding-top:8px;padding-bottom:8px}
-.logo{display:inline-flex;flex-direction:column;align-items:flex-start;text-decoration:none;font-family:"Montserrat","Segoe UI",Arial,sans-serif;font-style:italic}
-.lt{display:flex;align-items:flex-start;gap:3px}
-.akc{font-weight:900;font-size:clamp(38px,11vw,50px);line-height:.9;letter-spacing:-.04em;color:var(--red)}
-.cart{width:clamp(26px,7.6vw,34px);height:auto;margin-top:-1px;flex:none}
-.shopping{font-weight:800;font-size:clamp(28px,8.2vw,38px);line-height:.95;letter-spacing:-.035em;color:#1b1b1b;margin-top:-1px}
-.swoosh{width:min(100%,170px);height:10px;margin-top:3px}
-
-.hero{background:var(--red);color:#fff;padding:36px 0 60px;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
-.hero .txt{padding-bottom:0}
-h1{font-family:var(--head);font-weight:800;font-size:clamp(27px,7.8vw,58px);line-height:1.08;letter-spacing:-.035em}
-.hero p.lead{font-size:clamp(16px,4.4vw,19px);margin:18px 0 26px;max-width:28em;color:#ffe3e0}
-.cta{display:inline-flex;flex-direction:column;background:#fff;color:var(--red);text-decoration:none;padding:15px 28px;border-radius:16px;box-shadow:0 7px 0 var(--red-deep);transition:transform .15s,box-shadow .15s}
-.cta strong{font-family:var(--head);font-size:17px;font-weight:700;letter-spacing:-.01em}
-.cta span{font-size:13px;color:var(--muted);font-weight:500}
-.cta:hover{transform:translateY(3px);box-shadow:0 4px 0 var(--red-deep)}
-.cta:active{transform:translateY(7px);box-shadow:0 0 0 var(--red-deep)}
-.dl{display:flex;align-items:center;gap:12px;width:100%;max-width:460px;background:#fff;color:var(--ink);text-decoration:none;border-radius:30px;padding:11px 12px 11px 18px;box-shadow:0 7px 0 var(--red-deep);transition:transform .15s,box-shadow .15s}
-.dl:hover{transform:translateY(3px);box-shadow:0 4px 0 var(--red-deep)}
-.dl:active{transform:translateY(7px);box-shadow:0 0 0 var(--red-deep)}
-.dl .and{width:38px;height:38px;flex:none}
-.dl .dv{width:2px;align-self:stretch;margin:4px 2px;background:#f1c4c0;flex:none}
-.dl .dt{flex:1;min-width:0;display:flex;flex-direction:column}
-.dl .dt strong{font-family:"Montserrat","Segoe UI",Arial,sans-serif;font-style:italic;font-weight:800;color:var(--red);font-size:clamp(15px,4.6vw,21px);line-height:1.15;letter-spacing:-.02em}
-.dl .dt span{font-size:13px;color:#555;font-weight:500;margin-top:3px}
-.dl .go{width:48px;height:48px;border-radius:50%;background:var(--red);display:grid;place-items:center;flex:none}
-.dl .go svg{width:23px;height:23px;stroke:#fff;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-.stats{display:flex;gap:32px;margin-top:30px}
-.stat{display:flex;flex-direction:column}
-.stat[hidden]{display:none}
-.stat b{font-family:var(--head);font-weight:800;font-size:clamp(24px,7vw,34px);line-height:1;letter-spacing:-.03em}
-.stat span{font-size:13px;color:#ffc9c4;margin-top:6px;font-weight:600}
-.hero small{display:block;margin-top:24px;color:#ffe3e0;font-size:14.5px}
-.hero small a{color:#fff;font-weight:700}
-
-/* phone with swipeable screenshots */
-.phone-wrap{width:286px;margin:0 auto}
-.phone{background:#161110;border:9px solid #161110;border-radius:40px;overflow:hidden;box-shadow:0 30px 60px rgba(60,0,0,.45);animation:rise .8s .1s both cubic-bezier(.2,.8,.2,1)}
-@keyframes rise{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
-.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;border-radius:30px}
-.slides::-webkit-scrollbar{display:none}
-.slides img{flex:0 0 100%;width:100%;height:auto;aspect-ratio:540/1208;display:block;scroll-snap-align:center;background:#fff}
-.pager{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:22px}
-.arr{width:40px;height:40px;border-radius:50%;border:2px solid rgba(255,255,255,.75);background:transparent;cursor:pointer;position:relative;flex:none}
-.arr::before{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;border-left:2.5px solid #fff;border-bottom:2.5px solid #fff}
-.arr.prev::before{transform:translate(-30%,-50%) rotate(45deg)}
-.arr.next::before{transform:translate(-70%,-50%) rotate(-135deg)}
-.arr:hover{background:rgba(255,255,255,.15)}
-.dots{display:flex;gap:8px;align-items:center}
-.dots button{width:9px;height:9px;border-radius:5px;border:0;padding:0;background:rgba(255,255,255,.45);cursor:pointer;transition:width .2s,background .2s}
-.dots button.on{width:24px;background:#fff}
-
-section{padding:84px 0}
-h2{font-family:var(--head);font-weight:700;font-size:clamp(23px,5.6vw,34px);line-height:1.15;letter-spacing:-.025em;max-width:20em}
-.sub{color:var(--muted);margin-top:12px;max-width:34em}
-.feats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:48px;border-top:1px solid var(--line)}
-.feat{padding:28px 28px 28px 0;border-bottom:1px solid var(--line)}
-.feat h3{font-family:var(--head);font-size:17px;font-weight:700;letter-spacing:-.015em;margin-bottom:8px}
-.feat p{color:var(--muted);font-size:16px}
-
-.steps{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.steps ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:44px;counter-reset:s}
-.steps li{counter-increment:s;padding-top:18px;border-top:4px solid var(--red)}
-.steps li::before{content:counter(s);font-family:var(--head);font-weight:800;font-size:34px;color:var(--red);display:block;line-height:1;margin-bottom:10px}
-.steps li b{display:block;font-size:16px;font-family:var(--head);font-weight:700;letter-spacing:-.01em}
-.steps li p{color:var(--muted);font-size:16px;margin-top:4px}
-.more{margin-top:36px}
-.more a{color:var(--red);font-weight:600}
-
-.vendor{background:var(--blue);color:#fff}
-.vendor .wrap{display:flex;gap:40px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.vendor p{color:#cfe0f3;margin-top:12px;max-width:34em}
-.vendor .btns{display:flex;gap:16px;flex-wrap:wrap}
-.vendor .cta{box-shadow:0 8px 0 #0f3560;color:var(--blue)}
-.vendor .cta:hover{box-shadow:0 5px 0 #0f3560}
-
-footer{padding:40px 0;color:var(--muted);font-size:15px}
-footer a{color:var(--red);font-weight:600}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-
-@media (max-width:820px){
-  .hero{padding:28px 0 48px}
-  .hero .wrap{grid-template-columns:1fr;gap:6px}
-  .hero .txt{padding-bottom:30px}
-  .feats,.steps ol{grid-template-columns:1fr}
-  .feat{padding-right:0}
-  section{padding:64px 0}
-}
-@media (max-width:420px){.dl .dv{display:none}.dl .and{width:30px;height:30px}.dl .go{width:40px;height:40px}.dl .go svg{width:20px;height:20px}.dl{padding:10px 10px 10px 14px;gap:10px}}
-@media (prefers-reduced-motion:reduce){.phone{animation:none}.cta,.dl{transition:none}html{scroll-behavior:auto}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=6">
 </head>
 <body>
-
-<nav>
-  <div class="wrap">
-    <a class="logo" href="#" aria-label="AKC Shopping">
-      <span class="lt">
-        <span class="akc">AKC</span>
-        <svg class="cart" viewBox="0 0 64 56" fill="none" stroke="#CC0000" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M3 6h10l7 28h32l7-21H16" stroke-width="5"/>
-          <path d="M28 14v18M38 14v18M48 14v18M20 23h37" stroke-width="2.6"/>
-          <circle cx="26" cy="46" r="4.5" fill="#CC0000" stroke="none"/><circle cx="48" cy="46" r="4.5" fill="#CC0000" stroke="none"/>
-        </svg>
-      </span>
-      <span class="shopping">Shopping</span>
-      <svg class="swoosh" viewBox="0 0 170 10" fill="none" aria-hidden="true"><path d="M2 8C40 1 110 0 168 5" stroke="#CC0000" stroke-width="3" stroke-linecap="round"/></svg>
-    </a>
-  </div>
-</nav>
-
-<header class="hero">
-  <div class="wrap">
-    <div class="txt">
-      <h1>All You Need,<br>All in One Place</h1>
-      <p class="lead">Browse many stores in one app, pay with Airtel Money, TNM Mpamba or bank transfer, and follow your order until it reaches your door.</p>
-      <a class="dl" href="https://github.com/AKC-SHOPPING/akc-shopping-app/releases/latest/download/AKC-Shopping.apk">
-        <svg class="and" viewBox="0 0 48 48" fill="#CC0000" stroke="#CC0000" stroke-linecap="round" aria-hidden="true">
-          <path d="M10 20a14 14 0 0 1 28 0z" stroke="none"/><path d="M15 8 12 3M33 8l3-5" stroke-width="2"/>
-          <circle cx="19" cy="14" r="1.7" fill="#fff" stroke="none"/><circle cx="29" cy="14" r="1.7" fill="#fff" stroke="none"/>
-          <rect x="10" y="22" width="28" height="16" rx="3" stroke="none"/><rect x="3" y="22" width="5" height="13" rx="2.5" stroke="none"/><rect x="40" y="22" width="5" height="13" rx="2.5" stroke="none"/>
-          <rect x="16" y="36" width="5" height="9" rx="2.5" stroke="none"/><rect x="27" y="36" width="5" height="9" rx="2.5" stroke="none"/>
-        </svg>
-        <span class="dv"></span>
-        <span class="dt"><strong>Download for Android</strong><span>Version <span class="app-ver">1.0.1</span>, <span class="app-size">59.7 MB</span></span></span>
-        <span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg></span>
-      </a>
-      <div class="stats" aria-live="polite">
-        <div class="stat" id="stat-dl" hidden><b id="n-dl">0</b><span>downloads</span></div>
-        <div class="stat" id="stat-views" hidden><b id="n-views">0</b><span>page views</span></div>
-      </div>
-      <small>Need help installing? <a href="#install">See the 3 steps</a>.</small>
-    </div>
-
-    <div class="phone-wrap">
-      <div class="phone">
-        <div class="slides" id="slides" tabindex="0" aria-label="App screenshots. Swipe to see more.">
-          <img src="images/home.jpg" alt="AKC Shopping home screen with banners, flash sale and categories" width="540" height="1208">
-          <img src="images/search.jpg" alt="Search products screen with categories and product cards" width="540" height="1208" loading="lazy">
-          <img src="images/product.jpg" alt="Product page with photos, price, vendor and Buy Now button" width="540" height="1208" loading="lazy">
-          <img src="images/shopclips.jpg" alt="ShopClips video feed with product and View Product button" width="540" height="1208" loading="lazy">
-          <img src="images/profile.jpg" alt="Profile screen with order summary and vendor chats" width="540" height="1208" loading="lazy">
-        </div>
-      </div>
-      <div class="pager">
-        <button class="arr prev" id="prev" type="button" aria-label="Previous screen"></button>
-        <div class="dots" id="dots"></div>
-        <button class="arr next" id="next" type="button" aria-label="Next screen"></button>
-      </div>
-    </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="../index.html" aria-label="All Kind Choice Tech Ltd, home"><svg viewBox="0 0 48 48" role="img" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#0c1431"/>
+<path d="M26.2 8h5.6L41 40h-6.8z" fill="#e5161d"/>
+<path d="M27 8h-4.6L9 40h7.2l7.2-21z" fill="#f4f6ff"/>
+<ellipse cx="24" cy="26" rx="19" ry="6.4" transform="rotate(-24 24 26)" fill="none" stroke="#e5161d" stroke-width="3.4" stroke-dasharray="46 14" stroke-linecap="round"/>
+<g fill="#fff"><rect x="21.2" y="30" width="2.6" height="2.6" rx=".6"/><rect x="24.8" y="30" width="2.6" height="2.6" rx=".6"/><rect x="21.2" y="33.6" width="2.6" height="2.6" rx=".6"/><rect x="24.8" y="33.6" width="2.6" height="2.6" rx=".6"/></g>
+<g fill="#e5161d"><rect x="35" y="7" width="3.4" height="3.4" rx=".7"/></g><g fill="#fff" opacity=".85"><rect x="39.4" y="11" width="2.4" height="2.4" rx=".5"/></g></svg><span>All Kind Choice<small>Tech Ltd</small></span></a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span></button>
+    <ul class="nav-links" id="nav-links"><li><a href="../index.html">Home</a></li><li><a href="../about.html">About</a></li><li><a href="../products.html" aria-current="page">Products</a></li><li><a href="../services.html">Services</a></li><li><a href="../contact.html">Contact</a></li><li><a class="btn btn-primary" href="../contact.html">Let’s Talk</a></li></ul>
   </div>
 </header>
-
-<section>
-  <div class="wrap">
-    <h2>Shopping that works the way you already pay and talk.</h2>
-    <p class="sub">Built in Malawi, for Malawian shoppers and sellers.</p>
-    <div class="feats">
-      <div class="feat"><h3>Many vendors, one app</h3><p>Compare products from different vendors without leaving the app.</p></div>
-      <div class="feat"><h3>Pay your way</h3><p>Airtel Money, TNM Mpamba or bank transfer, right inside the app.</p></div>
-      <div class="feat"><h3>Track your delivery</h3><p>See your order move from packing to shipped to delivered, with your driver’s name.</p></div>
-      <div class="feat"><h3>Flash sales</h3><p>Limited-time prices with a live countdown, so you know when a deal ends.</p></div>
-      <div class="feat"><h3>Message vendors</h3><p>Ask about a product before you buy. Every product has its own chat.</p></div>
-      <div class="feat"><h3>English, Chichewa and Tumbuka</h3><p>Use the app in the language you are most comfortable with.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="steps" id="install">
-  <div class="wrap">
-    <h2>Install in 3 steps</h2>
-    <p class="sub">AKC Shopping is not on the Play Store yet, so Android asks you to confirm the install. This is normal for apps downloaded outside the Play Store.</p>
-    <ol>
-      <li><b>Download the app</b><p>Tap the Download button. If your browser warns about the file, choose Download anyway.</p></li>
-      <li><b>Open the file</b><p>If Android says your phone isn’t allowed to install unknown apps, tap Settings and turn on Allow from this source. Then go back.</p></li>
-      <li><b>Install without scanning</b><p>If Play Protect shows a warning, tap More details, then Install without scanning. Tap Install, then Open.</p></li>
-    </ol>
-    <p class="more">Want every screen explained? <a href="install.html">Open the full install guide</a>.</p>
-  </div>
-</section>
-
-<section class="vendor">
-  <div class="wrap">
+<main id="main">
+<section class="page-hero app-hero akc-hero"><div class="orbit" aria-hidden="true"><svg viewBox="0 0 800 800" fill="none">
+<defs><linearGradient id="og14" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e5161d" stop-opacity=".9"/><stop offset=".5" stop-color="#2f6bff" stop-opacity=".55"/><stop offset="1" stop-color="#2f6bff" stop-opacity="0"/></linearGradient></defs>
+<ellipse cx="400" cy="400" rx="385" ry="150" transform="rotate(-24 400 400)" stroke="url(#og14)" stroke-width="2"/>
+<ellipse cx="400" cy="400" rx="300" ry="115" transform="rotate(-24 400 400)" stroke="#fff" stroke-opacity=".12"/>
+<ellipse cx="400" cy="400" rx="215" ry="82" transform="rotate(-24 400 400)" stroke="#fff" stroke-opacity=".08"/>
+<circle cx="716" cy="267" r="8" fill="#e5161d"/><circle cx="716" cy="267" r="18" stroke="#e5161d" stroke-opacity=".35"/>
+</svg></div>
+  <div class="wrap hero-grid">
     <div>
-      <h2>Sell on AKC Shopping</h2>
-      <p>Open the app, choose Become a vendor, and send your details for approval. Once approved, your products reach customers across Malawi.</p>
+      <div class="app-id"><img src="../images/akc-shopping-icon.png" alt="AKC Shopping app icon" width="84" height="84"><span class="badge" style="color:#ff7a80">An app by All Kind Choice Tech Ltd</span></div>
+      <div class="wordmark" aria-hidden="true"><span class="a">AKC</span><svg viewBox="0 0 64 56" fill="none" stroke="#ff4d54" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h10l7 28h32l7-21H16" stroke-width="5"/><path d="M28 14v18M38 14v18M48 14v18M20 23h37" stroke-width="2.6"/><circle cx="26" cy="46" r="4.5" fill="#ff4d54" stroke="none"/><circle cx="48" cy="46" r="4.5" fill="#ff4d54" stroke="none"/></svg><span class="s">Shopping</span></div>
+      <h1 style="margin-top:18px;font-size:clamp(34px,5.6vw,56px)">All You Need,<br>All in One Place</h1>
+      <p class="lead">Browse many stores in one app, pay with Airtel Money, TNM Mpamba or bank transfer, and follow your order until it reaches your door.</p>
+      <div class="cta-row"><a class="btn btn-red" href="https://github.com/AKC-SHOPPING/akc-shopping-app/releases/latest/download/AKC-Shopping.apk" rel="noopener">Download for Android <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg></a><a class="btn btn-ghost" href="#install">How to install</a></div>
+      <p class="dl-meta">Android · Version <span class="app-ver">1.0.1</span> · <span class="app-size">59.7 MB</span></p>
+      <div class="dl-stats" aria-live="polite"><div class="st" id="stat-dl" hidden><b id="n-dl">0</b><span>downloads</span></div><div class="st" id="stat-views" hidden><b id="n-views">0</b><span>page views</span></div></div>
     </div>
-    <div class="btns">
-    <a class="cta" href="https://github.com/AKC-SHOPPING/akc-shopping-app/releases/latest/download/AKC-Shopping.apk">
-      <strong>Get the app</strong>
-      <span>Android, free</span>
-    </a>
-    <a class="cta" href="https://akc-shopping.github.io/">
-      <strong>All apps</strong>
-      <span>More from AKC</span>
-    </a>
-    </div>
+    <div class="slider"><div class="phone"><div class="slides" id="slides" tabindex="0" aria-label="App screenshots. Swipe to see more."><img src="images/home.jpg" alt="AKC Shopping home screen with banners, flash sale and categories" width="540" height="1208"><img src="images/search.jpg" alt="Search products screen with categories and product cards" width="540" height="1208" loading="lazy"><img src="images/product.jpg" alt="Product page with photos, price, vendor and Buy Now button" width="540" height="1208" loading="lazy"><img src="images/shopclips.jpg" alt="ShopClips video feed with product and View Product button" width="540" height="1208" loading="lazy"><img src="images/profile.jpg" alt="Profile screen with order summary and vendor chats" width="540" height="1208" loading="lazy"></div></div>
+      <div class="pager"><button class="arr prev" id="prev" type="button" aria-label="Previous screen"></button><div class="dots" id="dots"></div><button class="arr next" id="next" type="button" aria-label="Next screen"></button></div></div>
   </div>
 </section>
-
-<footer>
+<section class="white"><div class="wrap">
+  <div class="rv"><div class="eyebrow">Features</div><h2 style="max-width:16em">Shopping that works the way you already pay and talk.</h2><p class="lead" style="margin-top:14px">Built in Malawi, for Malawian shoppers and sellers.</p></div>
+  <div class="fgrid">
+    <div class="fi rv"><h3>Many vendors, one app</h3><p>Compare products from different vendors without leaving the app.</p></div>
+    <div class="fi rv"><h3>Pay your way</h3><p>Airtel Money, TNM Mpamba or bank transfer, right inside the app.</p></div>
+    <div class="fi rv"><h3>Track your delivery</h3><p>See your order move from packing to shipped to delivered, with your driver’s name.</p></div>
+    <div class="fi rv"><h3>Flash sales</h3><p>Limited-time prices with a live countdown, so you know when a deal ends.</p></div>
+    <div class="fi rv"><h3>Message vendors</h3><p>Ask about a product before you buy. Every product has its own chat.</p></div>
+    <div class="fi rv"><h3>English, Chichewa and Tumbuka</h3><p>Use the app in the language you are most comfortable with.</p></div>
+  </div>
+</div></section>
+<section id="install"><div class="wrap">
+  <div class="rv"><div class="eyebrow">Install</div><h2>Install in 3 steps</h2><p class="lead" style="margin-top:14px">AKC Shopping is not on the Play Store yet, so Android asks you to confirm the install. This is normal for apps downloaded outside the Play Store.</p></div>
+  <ol class="howto">
+    <li class="rv"><b>Download the app</b><p>Tap the Download button. If your browser warns about the file, choose Download anyway.</p></li>
+    <li class="rv"><b>Open the file</b><p>If Android says your phone isn’t allowed to install unknown apps, tap Settings and turn on Allow from this source. Then go back.</p></li>
+    <li class="rv"><b>Install without scanning</b><p>If Play Protect shows a warning, tap More details, then Install without scanning. Tap Install, then Open.</p></li>
+  </ol>
+  <p style="margin-top:36px">Want every screen explained? <a class="link-arrow" href="install.html">Open the full install guide <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+</div></section>
+<section class="vendor-band"><div class="orbit" aria-hidden="true"><svg viewBox="0 0 800 800" fill="none">
+<defs><linearGradient id="og15" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e5161d" stop-opacity=".9"/><stop offset=".5" stop-color="#2f6bff" stop-opacity=".55"/><stop offset="1" stop-color="#2f6bff" stop-opacity="0"/></linearGradient></defs>
+<ellipse cx="400" cy="400" rx="385" ry="150" transform="rotate(-24 400 400)" stroke="url(#og15)" stroke-width="2"/>
+<ellipse cx="400" cy="400" rx="300" ry="115" transform="rotate(-24 400 400)" stroke="#fff" stroke-opacity=".12"/>
+<ellipse cx="400" cy="400" rx="215" ry="82" transform="rotate(-24 400 400)" stroke="#fff" stroke-opacity=".08"/>
+<circle cx="716" cy="267" r="8" fill="#e5161d"/><circle cx="716" cy="267" r="18" stroke="#e5161d" stroke-opacity=".35"/>
+</svg></div><div class="wrap">
+  <div class="rv"><h2 style="max-width:14em">Sell on AKC Shopping</h2><p>Open the app, choose Become a vendor, and send your details for approval. Once approved, your products reach customers across Malawi.</p></div>
+  <div class="btns"><a class="btn btn-white" href="https://github.com/AKC-SHOPPING/akc-shopping-app/releases/latest/download/AKC-Shopping.apk" rel="noopener">Get the app</a><a class="btn btn-ghost" href="../products.html">All our products</a></div>
+</div></section>
+<section class="white" style="padding:clamp(40px,6vw,64px) 0"><div class="wrap"><p>AKC Shopping terms, privacy policy and partner agreements: <a class="link-arrow" href="../legal/#akc-shopping">AKC Shopping legal documents <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p></div></section>
+</main>
+<footer class="site-footer">
   <div class="wrap">
-    <div>AKC Shopping <span class="app-ver">1.0.1</span>, made in Malawi</div>
-    <div><a href="https://akc-shopping.github.io/legal/">Terms and policies</a> · <a href="https://akc-shopping.github.io/">All apps</a></div>
-    <div>A product of All Kind Choice (AKC) Tech Ltd</div>
+    <div class="f-grid">
+      <div class="f-about">
+        <a class="brand" href="../index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#0c1431"/>
+<path d="M26.2 8h5.6L41 40h-6.8z" fill="#e5161d"/>
+<path d="M27 8h-4.6L9 40h7.2l7.2-21z" fill="#f4f6ff"/>
+<ellipse cx="24" cy="26" rx="19" ry="6.4" transform="rotate(-24 24 26)" fill="none" stroke="#e5161d" stroke-width="3.4" stroke-dasharray="46 14" stroke-linecap="round"/>
+<g fill="#fff"><rect x="21.2" y="30" width="2.6" height="2.6" rx=".6"/><rect x="24.8" y="30" width="2.6" height="2.6" rx=".6"/><rect x="21.2" y="33.6" width="2.6" height="2.6" rx=".6"/><rect x="24.8" y="33.6" width="2.6" height="2.6" rx=".6"/></g>
+<g fill="#e5161d"><rect x="35" y="7" width="3.4" height="3.4" rx=".7"/></g><g fill="#fff" opacity=".85"><rect x="39.4" y="11" width="2.4" height="2.4" rx=".5"/></g></svg><span>All Kind Choice<small>Tech Ltd</small></span></a>
+        <p>A technology company from Malawi building digital products and solutions that simplify everyday life.</p>
+      </div>
+      <div><h4>Company</h4><ul><li><a href="../about.html">About</a></li><li><a href="../services.html">Services</a></li><li><a href="../contact.html">Contact</a></li></ul></div>
+      <div><h4>Products</h4><ul><li><a href="../akc-shopping-app/">AKC Shopping</a></li><li><a href="../tenga.html">Tenga</a></li><li><a href="../campusnest.html">CampusNest</a></li></ul></div>
+      <div><h4>Legal &amp; Policies</h4><ul><li><a href="../legal/">All legal documents</a></li><li><a href="../legal/#akc-shopping">AKC Shopping</a></li><li><a href="../legal/#tenga">Tenga</a></li><li><a href="../legal/#campusnest">CampusNest</a></li></ul></div>
+    </div>
+    <div class="f-base"><span>© 2026 All Kind Choice Tech Ltd. All rights reserved.</span><span><a href="mailto:allkindchoicetechltd@gmail.com" style="text-decoration:none">allkindchoicetechltd@gmail.com</a></span></div>
   </div>
 </footer>
-
+<script src="../main.js" defer></script>
 <script>
 (function(){
-  // Change these to hide a number until it passes a minimum.
+  // Hide a number until it passes a minimum.
   var MIN_DOWNLOADS=0, MIN_VIEWS=0;
-  function show(id,n,min){
-    var box=document.getElementById('stat-'+id);
-    if(box&&typeof n==='number'&&isFinite(n)&&n>=min){
-      document.getElementById('n-'+id).textContent=n.toLocaleString('en-US');
-      box.hidden=false;
-    }
-  }
+  function show(id,n,min){var box=document.getElementById('stat-'+id);if(box&&typeof n==='number'&&isFinite(n)&&n>=min){document.getElementById('n-'+id).textContent=n.toLocaleString('en-US');box.hidden=false}}
   function cached(key){try{var o=JSON.parse(sessionStorage.getItem(key));if(o&&Date.now()-o.t<1800000)return o.v}catch(e){}return null}
   function save(key,v){try{sessionStorage.setItem(key,JSON.stringify({t:Date.now(),v:v}))}catch(e){}}
-
   // Downloads: GitHub counts every download of each APK file in the Releases.
   var d=cached('akc_dl');
-  if(d!==null){show('dl',d,MIN_DOWNLOADS)}
-  else{
-    fetch('https://api.github.com/repos/AKC-SHOPPING/akc-shopping-app/releases?per_page=100')
-      .then(function(r){if(!r.ok)throw 0;return r.json()})
-      .then(function(rel){
-        var t=0;
-        rel.forEach(function(r){(r.assets||[]).forEach(function(a){if(/\.apk$/i.test(a.name))t+=a.download_count||0})});
-        save('akc_dl',t);show('dl',t,MIN_DOWNLOADS);
-      }).catch(function(){});
+  if(d!==null){show('dl',d,MIN_DOWNLOADS)}else{
+    fetch('https://api.github.com/repos/AKC-SHOPPING/akc-shopping-app/releases?per_page=100').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(rel){
+      var t=0;rel.forEach(function(r){(r.assets||[]).forEach(function(a){if(/\.apk$/i.test(a.name))t+=a.download_count||0})});
+      save('akc_dl',t);show('dl',t,MIN_DOWNLOADS);
+    }).catch(function(){});
   }
-
   // Views: free shared counter (Abacus), counted once per browser session.
   var v=cached('akc_views');
-  if(v!==null){show('views',v,MIN_VIEWS)}
-  else{
-    fetch('https://abacus.jasoncameron.dev/hit/akc-shopping.github.io/landing')
-      .then(function(r){if(!r.ok)throw 0;return r.json()})
-      .then(function(j){save('akc_views',j.value);show('views',j.value,MIN_VIEWS)})
-      .catch(function(){});
+  if(v!==null){show('views',v,MIN_VIEWS)}else{
+    fetch('https://abacus.jasoncameron.dev/hit/akc-shopping.github.io/landing').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){save('akc_views',j.value);show('views',j.value,MIN_VIEWS)}).catch(function(){});
   }
 })();
 </script>
 <script>
+// Fills in the version and APK size from the latest GitHub release. If GitHub can't be reached, the text already on the page stays.
 (function(){
-  var sl=document.getElementById('slides');if(!sl)return;
-  var dots=document.getElementById('dots'),n=sl.children.length,t;
-  var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function cur(){return Math.round(sl.scrollLeft/sl.clientWidth)}
-  function go(i){sl.scrollTo({left:i*sl.clientWidth,behavior:calm?'auto':'smooth'})}
-  function mark(){var c=cur();for(var k=0;k<dots.children.length;k++)dots.children[k].className=k===c?'on':''}
-  for(var i=0;i<n;i++){(function(i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Show screen '+(i+1));b.onclick=function(){go(i)};dots.appendChild(b)})(i)}
-  sl.addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(mark,60)});
-  document.getElementById('prev').onclick=function(){go(Math.max(0,cur()-1))};
-  document.getElementById('next').onclick=function(){go(Math.min(n-1,cur()+1))};
-  sl.addEventListener('keydown',function(e){
-    if(e.key==='ArrowRight'){e.preventDefault();go(Math.min(n-1,cur()+1))}
-    if(e.key==='ArrowLeft'){e.preventDefault();go(Math.max(0,cur()-1))}
-  });
-  mark();
+  fetch('https://api.github.com/repos/AKC-SHOPPING/akc-shopping-app/releases/latest').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(rel){
+    function fill(cls,text){var els=document.querySelectorAll(cls);for(var i=0;i<els.length;i++)els[i].textContent=text}
+    if(rel.tag_name)fill('.app-ver',rel.tag_name.replace(/^v/i,''));
+    var apk=(rel.assets||[]).filter(function(a){return a.name==='AKC-Shopping.apk'})[0];
+    if(apk&&apk.size)fill('.app-size',(apk.size/1048576).toFixed(1)+' MB');
+  }).catch(function(){});
 })();
 </script>
-<script>
-// Fills in the version and APK size from the latest GitHub release.
-// If GitHub can't be reached, the text already on the page stays.
-(function(){
-  fetch('https://api.github.com/repos/AKC-SHOPPING/akc-shopping-app/releases/latest')
-    .then(function(r){if(!r.ok)throw 0;return r.json()})
-    .then(function(rel){
-      function fill(cls,text){var els=document.querySelectorAll(cls);for(var i=0;i<els.length;i++)els[i].textContent=text}
-      if(rel.tag_name)fill('.app-ver',rel.tag_name.replace(/^v/i,''));
-      var apk=(rel.assets||[]).filter(function(a){return a.name==='AKC-Shopping.apk'})[0];
-      if(apk&&apk.size)fill('.app-size',(apk.size/1048576).toFixed(1)+' MB');
-    }).catch(function(){});
-})();
-</script>
+
 </body>
 </html>
